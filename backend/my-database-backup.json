@@ -1,0 +1,62 @@
+{
+  "packages": {
+    "N8EdPOqiqms2EZzLb0Ix": {
+      "title": "test",
+      "days": 4,
+      "locations": [
+        {
+          "name": "galle",
+          "subLocations": [
+            "galle fort"
+          ]
+        }
+      ],
+      "description": "test discription",
+      "price": 1290,
+      "availableDates": [],
+      "images": [
+        "https://res.cloudinary.com/dyfllgtxc/image/upload/v1778586439/travelmate_packages/p5vzjgo1ux66bi6nqjio.jpg"
+      ],
+      "createdAt": "2026-05-12T11:47:20.839Z"
+    }
+  },
+  "users": {
+    "6JXRo0EveGcpJAXw3rbGfTvxc932": {
+      "createdAt": {
+        "_seconds": 1778586339,
+        "_nanoseconds": 337000000
+      },
+      "role": "admin",
+      "name": "Super Admin",
+      "email": "admin@travelmate.com"
+    },
+    "8SflfEaK9dM72VF8ACdKSGkK0cF3": {
+      "name": "Yashodha Amarasingha",
+      "email": "amara@gmail.com",
+      "role": "traveler",
+      "createdAt": "2026-04-29T09:12:10.115Z"
+    },
+    "91VSHbObnCXLLe65p6tt4WiMDwH3": {
+      "name": "Yashodha Amarasingha",
+      "email": "amarasinghayashodha@gmail.com",
+      "role": "guide",
+      "createdAt": "2026-04-29T09:11:38.266Z"
+    },
+    "ha9Ijc7t60XqnQAmswvpN0AelSO2": {
+      "name": "Yashodha Amarasingha",
+      "email": "amarasinghayashodh@gmail.com",
+      "role": "guide",
+      "createdAt": "2026-04-29T09:11:49.248Z"
+    },
+    "xd7GmKY5IPhu0RYcBaT9YQmol0W2": {
+      "name": "deneth",
+      "email": "contact.deneth@gmail.com",
+      "role": "guide",
+      "createdAt": "2026-05-12T11:34:51.109Z",
+      "country": "Sri Lanka",
+      "experienceLevel": "Beginner (0-2 years)",
+      "phone": "+9474041534",
+      "languagesSpoken": []
+    }
+  }
+}
